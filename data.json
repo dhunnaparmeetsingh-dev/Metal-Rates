@@ -1,30 +1,30 @@
 {
- "t": "2026-12-30T20:54:53.322926+00:00",
- "usdinr": 93.630979,
+ "t": "2026-12-31T01:27:13.081367+00:00",
+ "usdinr": 93.766649,
  "metals": {
   "gold": {
-   "price": 3532.4,
+   "price": 3521.6,
    "prev": 3564.199951171875,
    "open": 0.0,
    "hi": null,
    "lo": null
   },
   "silver": {
-   "price": 40.575,
+   "price": 40.34,
    "prev": 41.132999420166016,
    "open": 0.0,
    "hi": null,
    "lo": null
   },
   "copper": {
-   "price": 5.477,
+   "price": 5.488,
    "prev": 5.377999782562256,
    "open": 0.0,
    "hi": null,
    "lo": null
   },
   "alu": {
-   "price": 2570.75,
+   "price": 2571.0,
    "prev": 2670.0,
    "open": 0.0,
    "hi": null,
